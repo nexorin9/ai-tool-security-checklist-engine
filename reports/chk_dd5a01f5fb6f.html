@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI工具安全准入清单核查报告 - chk_dd5a01f5fb6f</title>
+    <style>
+        body { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; border-bottom: 3px solid #007bff; padding-bottom: 15px; }
+        .summary { background: #e9f4ff; padding: 20px; border-radius: 6px; margin: 20px 0; }
+        .summary .tool-name { font-size: 1.3em; font-weight: bold; color: #0056b3; }
+        .overall-status { display: inline-block; padding: 8px 20px; border-radius: 4px; font-weight: bold; margin-top: 10px; }
+        .overall-status.pass { background: #d4edda; color: #155724; }
+        .overall-status.pending { background: #fff3cd; color: #856404; }
+        .overall-status.fail { background: #f8d7da; color: #721c24; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th { background: #007bff; color: white; padding: 12px; text-align: left; }
+        td { padding: 10px; border-bottom: 1px solid #ddd; }
+        tr:hover { background: #f8f9fa; }
+        .severity-high { color: #dc3545; font-weight: bold; }
+        .severity-medium { color: #ffc107; }
+        .severity-low { color: #28a745; }
+        .suggestions { background: #fff3cd; padding: 15px; border-radius: 6px; margin-top: 20px; }
+        .suggestions h3 { color: #856404; margin-top: 0; }
+        .suggestions ul { margin: 0; padding-left: 20px; }
+        .footer { text-align: center; color: #999; font-size: 0.85em; margin-top: 30px; padding-top: 15px; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI工具安全准入清单核查报告</h1>
+        <div class="summary">
+            <div class="tool-name">工具名称：测试预问诊AI</div>
+            <div>报告ID：chk_dd5a01f5fb6f</div>
+            <div>检查时间：2026-06-01 18:15:57</div>
+            <div>综合评分：91.09/100</div>
+            <div class="overall-status pass">
+                准入状态：{"通过" if check_results.overall_pass else "待补充" if check_results.overall_status == "pending" else "未通过"}
+            </div>
+        </div>
+
+        <h2>维度评分详情</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>维度ID</th>
+                    <th>评分</th>
+                    <th>状态</th>
+                    <th>严重程度</th>
+                    <th>检查发现</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+            <tr>
+                <td>api-data-leak</td>
+                <td>100.0</td>
+                <td style="color: #28a745; font-weight: bold;">PASS</td>
+                <td>critical</td>
+                <td><ul><li>无</li></ul></td>
+            </tr>
+            
+            <tr>
+                <td>device-fingerprint</td>
+                <td>76.43</td>
+                <td style="color: #28a745; font-weight: bold;">PASS</td>
+                <td>medium</td>
+                <td><ul><li>无</li></ul></td>
+            </tr>
+            
+            <tr>
+                <td>sla-commitment</td>
+                <td>96.84</td>
+                <td style="color: #28a745; font-weight: bold;">PASS</td>
+                <td>critical</td>
+                <td><ul><li>无</li></ul></td>
+            </tr>
+            
+            </tbody>
+        </table>
+
+        <div class="suggestions">
+            <h3>整改建议清单</h3>
+            <ul>
+            </ul>
+        </div>
+
+        <div class="footer">
+            报告ID：{report_id} &nbsp;|&nbsp; 检查时间：{check_date} &nbsp;|&nbsp; AI工具安全准入清单核查引擎
+        </div>
+    </div>
+</body>
+</html>

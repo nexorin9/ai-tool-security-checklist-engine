@@ -1,0 +1,31 @@
+{
+  "tool_name": "问题配置演示AI",
+  "tool_type": "demo_with_issues",
+  "api_config": {
+    "api_endpoint": "https://us-cloud.example.com/v1/analyze",
+    "api_method": "POST",
+    "api_body": {
+      "patient_data": {
+        "name": "某患者",
+        "id_card": "110101199001011234",
+        "phone": "+86-139-xxxx-xxxx",
+        "medical_history": "有糖尿病家族史"
+      },
+      "clinical_notes": "患者主诉胸闷气短..."
+    },
+    "third_party_endpoints": [
+      "https://analytics.us-cloud.com/collect",
+      "https://ml-service.example.com/train"
+    ]
+  },
+  "device_config": {
+    "collect_webgl": true,
+    "collect_canvas": true,
+    "collect_ua": true,
+    "collect_screen_resolution": true,
+    "collect_touch_points": true,
+    "collect_keyboard_timing": true
+  },
+  "sla_document": "服务由美国团队提供，数据可能存储于美国数据中心。",
+  "version": "0.9.0-beta"
+}

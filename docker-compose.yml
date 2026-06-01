@@ -1,0 +1,19 @@
+# AI Tool Security Checklist Engine - Docker Compose
+version: '3.8'
+
+services:
+  checklist-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai-tool-security-checklist-engine
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    environment:
+      - DATABASE_URL=sqlite:///app/data/checklist.db
+      - REPORT_DIR=/app/reports
+      - LOG_LEVEL=INFO
+    restart: unless-stopped

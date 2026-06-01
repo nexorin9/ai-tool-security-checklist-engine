@@ -1,0 +1,32 @@
+{
+  "tool_name": "某预问诊AI助手",
+  "tool_type": "medical_chatbot",
+  "api_config": {
+    "api_endpoint": "https://api.example.com/v1/consult",
+    "api_method": "POST",
+    "api_body": {
+      "patient_phone": "+86-138-xxxx-xxxx",
+      "chief_complaint": "发热3天",
+      "symptoms": ["发热", "咳嗽", "乏力"],
+      "history": {
+        "past_illnesses": ["高血压", "糖尿病"],
+        "allergies": ["青霉素"]
+      },
+      "lab_results": {
+        "blood_test": true,
+        "ct_scan": false
+      }
+    },
+    "third_party_endpoints": [],
+    "data_encryption": "AES256",
+    "authentication": "OAuth2"
+  },
+  "device_config": {
+    "collect_webgl": false,
+    "collect_canvas": false,
+    "collect_ua": false,
+    "collect_screen_resolution": false
+  },
+  "sla_document": "数据仅存储于中国境内部署服务器（北京 region），不用于模型训练，服务可用性承诺 99.9%，响应时间不超过 200ms。",
+  "version": "1.0.0"
+}

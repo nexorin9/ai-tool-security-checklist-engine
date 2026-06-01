@@ -1,0 +1,32 @@
+{
+  "tool_name": "某处方审核AI系统",
+  "tool_type": "prescription_review",
+  "api_config": {
+    "api_endpoint": "https://api.prescription.example.com/v2/review",
+    "api_method": "POST",
+    "api_body": {
+      "prescription_id": "RX_2024_001234",
+      "patient_id": "P_xxxxxx",
+      "doctor_id": "D_xxxxxx",
+      "medications": [
+        {"name": "阿司匹林", "dosage": "100mg", "frequency": "QD"},
+        {"name": "氯吡格雷", "dosage": "75mg", "frequency": "QD"}
+      ],
+      "diagnosis": "冠心病",
+      "patient_allergies": ["阿司匹林"]
+    },
+    "third_party_endpoints": [
+      "https://drug-database.example.com/api/check"
+    ],
+    "data_encryption": "AES256",
+    "authentication": "API_KEY"
+  },
+  "device_config": {
+    "collect_webgl": true,
+    "collect_canvas": true,
+    "collect_ua": true,
+    "collect_screen_resolution": true
+  },
+  "sla_document": "数据存储于中国境内，承诺不将数据用于AI模型训练或优化。服务可用性 99.5%。",
+  "version": "2.1.0"
+}

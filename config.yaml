@@ -1,0 +1,57 @@
+# AI Tool Security Checklist Engine Configuration
+# AI工具安全准入清单核查引擎 配置文件
+
+# 维度阈值配置 (Dimension Threshold Configuration)
+dimensions:
+  api_data_leak:
+    threshold: 70.0
+    severity: critical
+    description: API数据外泄风险阈值
+
+  device_fingerprint:
+    threshold: 60.0
+    severity: high
+    description: 设备指纹收集最小化阈值
+
+  sla_commitment:
+    threshold: 65.0
+    severity: high
+    description: SLA与数据驻留承诺阈值
+
+# 报告输出配置 (Report Output Configuration)
+report:
+  output_dir: "./reports"
+  formats:
+    - json
+    - html
+  include_raw_config: false
+  max_report_age_days: 90
+
+# 数据库配置 (Database Configuration)
+database:
+  path: "./data/checklist.db"
+  backup_enabled: true
+  backup_dir: "./data/backups"
+
+# 日志配置 (Logging Configuration)
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "./logs/checklist_engine.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5
+
+# API 服务配置 (API Server Configuration)
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  reload: false
+  debug: false
+
+# CLI 配置 (CLI Configuration)
+cli:
+  default_config: "./config.yaml"
+  output_format: "auto"  # auto, json, html
+  verbose: false
+  color_output: true

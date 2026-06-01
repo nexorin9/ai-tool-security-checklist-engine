@@ -1,0 +1,35 @@
+{
+  "report_id": "chk_539b4f59dda1",
+  "check_date": "2026-06-01T18:04:08.440347",
+  "tool_name": "测试预问诊AI",
+  "overall_pass": true,
+  "overall_status": "pass",
+  "overall_score": 91.09,
+  "dimensions": [
+    {
+      "dimension_id": "api-data-leak",
+      "score": 100.0,
+      "status": "pass",
+      "passed": true,
+      "severity": "critical",
+      "findings": []
+    },
+    {
+      "dimension_id": "device-fingerprint",
+      "score": 76.43,
+      "status": "pass",
+      "passed": true,
+      "severity": "medium",
+      "findings": []
+    },
+    {
+      "dimension_id": "sla-commitment",
+      "score": 96.84,
+      "status": "pass",
+      "passed": true,
+      "severity": "critical",
+      "findings": []
+    }
+  ],
+  "findings": []
+}
